@@ -1,0 +1,577 @@
+
+/* Palette de couleurs */
+:root {
+    --light-gray: #EDEFEE;
+    --orange: #D08856;
+    --red: #AA210F;
+    --dark-gray: #41403C;
+    --white: #FFFFFF;
+}
+
+/* Navbar personnalisée */
+.bg-custom {
+    background-color: var(--dark-gray);
+}
+
+.bg-custom {
+    background-color: #41403C; /* Utilisez la couleur appropriée ici */
+}
+
+
+.navbar-brand img {
+    filter: brightness(1);
+}
+
+.nav-link.active {
+    color: #D08856 !important; /* Change la couleur de l'élément actif */
+}
+
+
+.nav-link {
+    color: var(--white);
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .dropdown-item:hover {
+    color: var(--orange);
+}
+
+.dropdown-menu {
+    background-color: var(--dark-gray);
+    border: none;
+}
+
+.dropdown-item {
+    color: var(--white);
+}
+
+.dropdown-item:hover {
+    background-color: var(--orange);
+    color: var(--white);
+}
+
+.navbar-toggler {
+    border-color: var(--orange);
+}
+/* Section Hero */
+/* Section Hero */
+#heroCarousel {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#heroCarousel .carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(0.5); /* Assombrit les images pour améliorer la lisibilité du texte */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Overlay sombre */
+    z-index: 1;
+}
+
+.carousel-caption {
+    position: absolute;
+    z-index: 2; /* Le texte doit être au-dessus de l'overlay */
+    bottom: 20%;
+    text-align: left;
+    color: var(--white);
+}
+
+.carousel-caption h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-family: 'Merriweather', serif;
+}
+
+.carousel-caption p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary {
+    background-color: #D08856;
+    border: none;
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--red);
+}
+
+
+/* Appliquer la police Merriweather pour les titres */
+h1, h2, h3, .navbar-brand, .carousel-caption h1 {
+    font-family: 'Lora', serif;
+}
+
+/* Appliquer la police Poppins pour le corps de texte */
+body, p, a, .nav-link, .dropdown-item, .btn {
+    font-family: 'lora', sans-serif;
+}
+
+
+/* Style de la section Destinations Populaires */
+#destinations {
+    background-color: var(--light-gray);
+}
+
+#destinations h2 {
+    color: var(--dark-gray);
+    font-family: 'Merriweather', serif;
+}
+
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    color: var(--dark-gray);
+    font-weight: 600;
+}
+
+.card-text {
+    color: var(--dark-gray);
+}
+
+.card-img-top {
+    height: 250px; /* Vous pouvez ajuster la hauteur selon vos besoins */
+    object-fit: cover; /* Redimensionne l'image pour qu'elle remplisse l'espace tout en conservant son ratio */
+    width: 100%; /* Assure que l'image prend toute la largeur de la carte */
+    border-top-left-radius: 10px; /* Conserve les coins arrondis si nécessaire */
+    border-top-right-radius: 10px;
+}
+
+
+.btn-primary {
+    background-color: #D08856; /* Orange de la palette */
+    border: none;
+    color: var(--white);
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--red); /* Rouge de la palette */
+}
+
+/* A propos */
+/* Section À propos de Nous */
+.about-section {
+    background: url('images/About.jpg') no-repeat center center/cover;
+    position: relative;
+    color: var(--white);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Overlay sombre */
+    z-index: 1;
+}
+
+.about-section .container {
+    position: relative;
+    z-index: 2; /* Place le contenu au-dessus de l'overlay */
+}
+
+h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--orange);
+}
+
+p {
+    font-family: 'Poppins', sans-serif;
+}
+
+.img-fluid {
+    border-radius: 15px;
+}
+
+.btn-primary {
+    background-color: var(--orange);
+    border: none;
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--red);
+}
+
+
+        /* Animation pour les cartes de la section */
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+.activities-section {
+    background-color: var(--light-gray);
+}
+
+.activities-section h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--dark-gray);
+    margin-bottom: 40px;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.activity-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.activity-item:hover {
+    transform: scale(1.05);
+}
+
+.activity-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.activity-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.activity-item:hover .activity-overlay {
+    opacity: 1;
+}
+
+/* Overlay de la carte avec texte centré */
+.activity-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centre verticalement le texte */
+    align-items: center; /* Centre horizontalement le texte */
+    opacity: 0;
+    padding: 20px; /* Espace entre le texte et le bord de la carte */
+    transition: opacity 0.3s;
+}
+
+.activity-item:hover .activity-overlay {
+    opacity: 1;
+}
+
+.activity-overlay h5 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-family: 'Merriweather', serif;
+    text-align: center; /* Centre le texte horizontalement */
+}
+
+.activity-overlay p {
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+    text-align: center; /* Centre le texte horizontalement */
+}
+
+/* Section Témoignages */
+#temoignages {
+    background-color: var(--light-gray); /* Couleur de fond de la section */
+}
+
+/* Style du titre de la section Témoignages */
+#temoignages h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--dark-gray);
+    margin-bottom: 30px;
+}
+
+/* Cartes de la section Témoignages */
+.temoignage-card {
+    height: 100%; /* Assure que toutes les cartes ont la même hauteur */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Équilibre le contenu à l'intérieur de la carte */
+}
+
+/* Style du texte des témoignages */
+.temoignage-card .card-text {
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-gray);
+}
+/* Section Galerie Vidéo */
+#galerie-video {
+    background-color: var(--light-gray);
+}
+.video-item {
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Overlay et bouton de lecture */
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.video-item:hover .video-overlay {
+    opacity: 1;
+}
+/* Section Blog / Conseils de Voyage */
+#blog {
+    background-color: var(--light-gray);
+}
+
+#blog h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--dark-gray);
+    margin-bottom: 40px;
+}
+
+/* Grille de blog */
+.blog-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+/* Blog Item */
+/* Blog Item */
+.blog-item {
+    display: flex;
+    background-color: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    max-height: 300px; /* Limite la hauteur de l'ensemble de l'élément */
+}
+
+.blog-item:hover {
+    transform: scale(1.02);
+}
+
+.blog-item .blog-img-wrapper {
+    flex: 1;
+    overflow: hidden; /* Cache l'image dépassant la zone */
+}
+
+.blog-img {
+    width: 100%;
+    height: 300px; /* Fixe la hauteur des images */
+    object-fit: cover; /* Garde le ratio et remplit la zone */
+}
+
+.blog-content {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.blog-content h3 {
+    font-family: 'Merriweather', serif;
+    color: var(--orange);
+    margin-bottom: 15px;
+}
+
+.blog-content p {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-gray);
+    margin-bottom: 15px;
+}
+
+.btn-link {
+    color: var(--orange);
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-link i {
+    margin-left: 5px;
+}
+
+/* Style alternatif pour blog item */
+.blog-item-alt {
+    flex-direction: row-reverse;
+}
+/* Lien personnalisé pour "Lire la suite" */
+.btn-lire-suite {
+    color: #D08856; /* Marron */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.btn-lire-suite:hover {
+    color: #AA210F; /* Rouge */
+    text-decoration: underline;
+}
+
+
+.text-section-title {
+    display: flex;
+    align-items: center;
+    font-size: 1.5em;
+}
+
+.text-section-title i {
+    font-size: 1.3em;
+    margin-right: 8px;
+}
+
+.newsletter-section {
+    background-color: var(--light-gray);
+    border-top: 5px solid var(--orange);
+    padding: 40px 20px;
+}
+
+.newsletter-section h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--dark-gray);
+}
+
+.newsletter-form .form-control {
+    border-radius: 5px;
+    border: 1px solid var(--orange);
+}
+
+.newsletter-form .btn-primary {
+    background-color: var(--orange);
+    border: none;
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.newsletter-form .btn-primary:hover {
+    background-color: var(--red);
+}
+.newsletter-form input[type="email"] {
+    border: 1px solid var(--dark-gray); /* Bordure par défaut */
+    transition: border-color 0.3s; /* Animation fluide lors du changement de bordure */
+}
+
+.newsletter-form input[type="email"]:hover {
+    border-color: var(--red) !important; /* Utilise la couleur rouge avec !important pour prioriser */
+    outline: none;
+    box-shadow: 0 0 5px var(--red); /* Ajoute un léger effet de surbrillance */
+}
+
+.newsletter-form input[type="email"]:focus {
+    border-color: var(--red) !important; /* Utilise la couleur rouge avec !important pour prioriser */
+    outline: none; /* Supprime l'effet bleu par défaut */
+    box-shadow: none; /* Supprime l'effet de l'ombre bleue par défaut de Bootstrap */
+    box-shadow: 0 0 5px var(--red); /* Ajoute un léger effet de surbrillance */
+}
+
+
+.footer-modern {
+    background-color: var(--dark-gray);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    border-top: 3px solid var(--orange); /* Bordure marron en haut */
+}
+
+.footer-title {
+    font-size: 1.2em;
+    color: var(--orange);
+    margin-bottom: 1rem;
+}
+
+.footer-link {
+    color: var(--white);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.5rem;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: var(--orange);
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    color: var(--white);
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-icon:hover {
+    color: var(--orange);
+}
+
+footer ul {
+    padding: 0;
+    list-style: none;
+}
+
+footer i {
+    margin-right: 10px;
+}

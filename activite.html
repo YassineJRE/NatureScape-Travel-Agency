@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activités - NatureScape</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f4f4;
+        }
+        .api-section {
+            padding: 60px 0;
+        }
+        .section-title {
+            color: #D08856;
+            font-family: 'Merriweather', serif;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .card {
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+        .card-img-top:hover {
+            transform: scale(1.1);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Barre de Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-custom sticky-top">
+
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="images/logo.png" alt="Logo InspirAventure" width="100" height="70">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link active dropdown-toggle" href="#" id="navbarDropdownClient" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Client
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="destinations.html">Destinations</a></li>
+                        <li><a class="dropdown-item " href="activite.html">Activités</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="propos.html">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Section Activités Extérieures (OpenStreetMap Overpass API) -->
+<section class="container api-section">
+    <h2 class="section-title">Activités Extérieures (Parcs et Loisirs)</h2>
+    <div class="row" id="osm-activities-container">
+        <!-- Contenu généré par JavaScript -->
+    </div>
+</section>
+
+<!-- Section Activités Culturelles (API d'images Unsplash) -->
+<section class="container api-section">
+    <h2 class="section-title">Activités Culturelles avec Images</h2>
+    <div class="row" id="cultural-activities-container">
+        <!-- Contenu généré par JavaScript -->
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer-modern bg-dark text-light py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Section sur l'entreprise -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">NatureScape</h5>
+                <p>Explorez le monde avec nous et découvrez des aventures uniques, en restant connecté à la beauté de la nature et aux voyages écoresponsables.</p>
+                <div class="mt-3">
+                    <img src="images/logo.png" alt="Logo " class="img-fluid" style="max-width: 150px;">
+                </div>
+            </div>
+
+            <!-- Liens rapides -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">Liens rapides</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="footer-link">Accueil</a></li>
+                    <li><a href="destinations.html" class="footer-link">Destinations</a></li>
+                    <li><a href="activite.html" class="footer-link">Activités</a></li>
+                    <li><a href="propos.html" class="footer-link">Conseils de Voyage</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact rapide -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">Contact</h5>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-map-marker-alt me-2"></i> Adresse, Ville, Pays</li>
+                    <li><i class="fas fa-envelope me-2"></i> yassine@NatureScape.com</li>
+                    <li><i class="fas fa-phone-alt me-2"></i> + 01 234 567 88</li>
+                </ul>
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="col-md-3 col-lg-3 mb-4 text-center">
+                <h5 class="footer-title text-uppercase text-orange">Suivez-nous</h5>
+                <div class="social-icons">
+                    <a href="contact.html" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+           <!-- Ligne de séparation -->
+           <hr class="mt-3" style="border-color: var(--orange);">
+        <!-- Copyright -->
+        <div class="text-center mt-3">
+            <p>© 2024 NatureScape. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Script JavaScript -->
+<script>
+    const unsplashAccessKey = 'jJ36O1C1y5sLoAeUMbiqLRjaXryyjeJF9ERiAlWbhO8'; // Votre clé API Unsplash
+
+    // OpenStreetMap Overpass API pour récupérer des parcs et loisirs
+    async function fetchOSMActivities() {
+        const query = `
+            [out:json];
+            node["leisure"="park"](around:10000,48.8566,2.3522); // Paris, France
+            out body;
+        `;
+        try {
+            const response = await fetch('https://overpass-api.de/api/interpreter?data=' + encodeURIComponent(query));
+            const data = await response.json();
+            const container = document.getElementById('osm-activities-container');
+
+            data.elements.forEach(activity => {
+                const card = `
+                    <div class="col-md-6 mb-4">
+                        <div class="card p-3 h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">${activity.tags.name || 'Parc sans nom'}</h5>
+                                <p class="card-text">Type: ${activity.tags.leisure || 'Non spécifié'}</p>
+                                <p class="card-text">Localisation: Latitude ${activity.lat}, Longitude ${activity.lon}</p>
+                                <a href="https://www.openstreetmap.org/?mlat=${activity.lat}&mlon=${activity.lon}#map=18/${activity.lat}/${activity.lon}" class="btn btn-primary" target="_blank">Voir sur la carte</a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += card;
+            });
+        } catch (error) {
+            console.error('Erreur lors de la récupération des activités OSM:', error);
+        }
+    }
+
+    // Unsplash API pour récupérer des images liées aux activités culturelles
+    async function fetchCulturalActivitiesWithImages() {
+        const searchTerms = ['culture', 'art', 'festival', 'music']; // Mots-clés de recherche
+        const container = document.getElementById('cultural-activities-container');
+        container.innerHTML = '<p class="text-center">Chargement des images...</p>';
+
+        try {
+            for (const term of searchTerms) {
+                const response = await fetch(`https://api.unsplash.com/search/photos?query=${term}&client_id=${unsplashAccessKey}&per_page=5`);
+                const data = await response.json();
+
+                if (data.results.length === 0) {
+                    container.innerHTML += `<p class="text-center">Aucune image trouvée pour "${term}".</p>`;
+                    continue;
+                }
+
+                data.results.forEach(image => {
+                    const card = `
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="${image.urls.regular}" alt="${term}" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 class="card-title">${term.charAt(0).toUpperCase() + term.slice(1)}</h5>
+                                    <p class="card-text">Découvrez des images inspirantes liées à ${term}.</p>
+                                    <a href="${image.links.html}" class="btn btn-primary btn-sm mt-2" target="_blank">Voir sur Unsplash</a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    container.innerHTML += card;
+                });
+            }
+        } catch (error) {
+            console.error('Erreur lors de la récupération des images Unsplash:', error);
+            container.innerHTML = '<p class="text-center text-danger">Erreur lors du chargement des images. Veuillez réessayer plus tard.</p>';
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        fetchOSMActivities();
+        fetchCulturalActivitiesWithImages();
+    });
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

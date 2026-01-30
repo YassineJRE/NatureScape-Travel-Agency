@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos -  NatureScape</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .about-section {
+            padding: 60px 0;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            margin-bottom: 30px; /* Espace ajouté */
+        }
+
+        .about-title {
+            color: #D08856;
+            font-family: 'Merriweather', serif;
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 40px;
+        }
+
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 30px; /* Espace ajouté */
+        }
+
+        .about-image {
+    width: 350px; /* Vous pouvez définir une largeur fixe */
+    height: auto; /* Maintenir le ratio d'aspect */
+    clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%);
+    margin-bottom: 20px;
+}
+
+
+        .about-text {
+            flex: 1;
+            max-width: 50%;
+            color: #41403C;
+        }
+
+        iframe {
+            border: none;
+            width: 100%;
+            height: 450px;
+            border-radius: 10px;
+            margin-bottom: 30px; /* Espace ajouté */
+        }
+        .valeurs-section {
+            padding: 60px 0;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        .valeurs-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            background-color: #ffffff;
+            transition: transform 0.3s;
+        }
+        .valeurs-card:hover {
+            transform: translateY(-10px);
+        }
+        .valeurs-icon {
+            font-size: 50px;
+            color: #D08856;
+            margin-bottom: 20px;
+        }
+        .valeurs-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #41403C;
+            margin-bottom: 10px;
+        }
+        .valeurs-description {
+            color: #777;
+        }
+        .history-text-container {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #41403C;
+    padding: 20px;
+    text-align: left; /* Alignement à gauche */
+    animation: fadeIn 1.5s;
+}
+
+.history-content {
+    align-items: flex-start; /* Alignement des éléments au début */
+}
+
+.history-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+        footer {
+            margin-top: 30px; /* Espace ajouté */
+        }
+    </style>
+</head>
+<body>
+
+<!-- Barre de Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-custom sticky-top">
+
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="images/logo.png" alt="Logo InspirAventure" width="100" height="70">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownClient" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Client
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="destinations.html">Destinations</a></li>
+                        <li><a class="dropdown-item " href="activite.html">Activités</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="propos.html">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Section À propos -->
+<section class="container">
+    <h2 class="about-title">À propos de Nous</h2>
+    <div class="about-content">
+        <img src="images/photo7.jpg" alt="Notre mission" class="img-fluid about-image">
+        <div class="about-text">
+            <h3>Notre Mission</h3>
+            <p>NatureScape est dédiée à offrir des expériences de voyage enrichissantes et écoresponsables. Nous croyons que l'exploration du monde est le moyen ultime de se connecter aux merveilles de la nature et de découvrir des cultures diversifiées.</p>
+            <p>Nous aspirons à inspirer les gens à voyager tout en préservant la planète et en respectant les communautés locales. Avec nos services, vous découvrirez des destinations magnifiques tout en prenant soin de l'environnement.</p>
+        <br><br><br>
+            <h3>Notre Vision</h3>
+            <p>Nous visons à devenir le leader des voyages écoresponsables en proposant des itinéraires qui respectent la biodiversité et soutiennent les économies locales. InspirAventure s'engage à réduire l'empreinte carbone de chaque voyage et à encourager la sensibilisation à l'importance de la conservation de la nature.</p>
+        
+            
+        </div>
+        
+    </div>
+<!-- Section Nos valeurs -->
+<section class="valeurs-section">
+    <h2 class="mb-5">Nos valeurs</h2>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="valeurs-card p-4">
+                    <div class="valeurs-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="valeurs-title">Durabilité</h3>
+                    <p class="valeurs-description">Nous nous engageons à promouvoir des pratiques respectueuses de l'environnement pour protéger notre planète.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="valeurs-card p-4">
+                    <div class="valeurs-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="valeurs-title">Respect</h3>
+                    <p class="valeurs-description">Nous valorisons le respect des cultures locales et favorisons l'intégrité dans nos relations.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="valeurs-card p-4">
+                    <div class="valeurs-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="valeurs-title">Responsabilité globale</h3>
+                    <p class="valeurs-description">Nous prenons en compte l'impact global de nos actions et encourageons des voyages conscients.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Section Histoire -->
+<section class="container history-section">
+    <h2 class="section-title">Notre Histoire</h2>
+    <div class="history-content d-flex flex-wrap justify-content-between align-items-center">
+        <div class="history-text-container col-md-6">
+            <p class="history-text">
+                Fondée en 2024 par une équipe passionnée de voyageurs et de protecteurs de l'environnement, NatureScape a commencé par offrir des itinéraires de randonnée responsables. <br><br>
+                Avec le temps, notre entreprise a grandi et s'est diversifiée en proposant des aventures écoresponsables dans le monde entier, tout en conservant notre engagement envers la durabilité et le respect des cultures locales. <br><br>
+                Chaque étape de notre parcours a été marquée par notre mission de rendre le monde meilleur à travers des expériences de voyage conscientes.
+            </p>
+        </div>
+        <div class="history-image-container col-md-5">
+            <img src="images/logo-png.png" alt="Notre Histoire" class="img-fluid rounded history-image">
+        </div>
+    </div>
+</section>
+
+
+    <h3 class="about-title mt-5">Notre Localisation</h3>
+    <div id="map-container" class="mt-4">
+        <!-- Carte Waze -->
+        <iframe src="https://embed.waze.com/iframe?zoom=15&lat=46.103979&lon=-64.801288&pin=1" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer-modern bg-dark text-light py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Section sur l'entreprise -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">NatureScape</h5>
+                <p>Explorez le monde avec nous et découvrez des aventures uniques, en restant connecté à la beauté de la nature et aux voyages écoresponsables.</p>
+                <div class="mt-3">
+                    <img src="images/logo.png" alt="Logo " class="img-fluid" style="max-width: 150px;">
+                </div>
+            </div>
+
+            <!-- Liens rapides -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">Liens rapides</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="footer-link">Accueil</a></li>
+                    <li><a href="destinations.html" class="footer-link">Destinations</a></li>
+                    <li><a href="activite.html" class="footer-link">Activités</a></li>
+                    <li><a href="propos.html" class="footer-link">Conseils de Voyage</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact rapide -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">Contact</h5>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-map-marker-alt me-2"></i> Adresse, Ville, Pays</li>
+                    <li><i class="fas fa-envelope me-2"></i> yassine@NatureScape.com</li>
+                    <li><i class="fas fa-phone-alt me-2"></i> + 01 234 567 88</li>
+                </ul>
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="col-md-3 col-lg-3 mb-4 text-center">
+                <h5 class="footer-title text-uppercase text-orange">Suivez-nous</h5>
+                <div class="social-icons">
+                    <a href="contact.html" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+           <!-- Ligne de séparation -->
+           <hr class="mt-3" style="border-color: var(--orange);">
+        <!-- Copyright -->
+        <div class="text-center mt-3">
+            <p>© 2024 NatureScape. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(
+            (position) => {
+                const userLat = position.coords.latitude;
+                const userLon = position.coords.longitude;
+                const companyLat = 46.103979; // Latitude de l'Université de Moncton
+                const companyLon = -64.801288; // Longitude de l'Université de Moncton
+                const iframe = document.querySelector('iframe');
+                iframe.src = `https://embed.waze.com/iframe?zoom=15&lat=${companyLat}&lon=${companyLon}&pin=1&from=${userLat},${userLon}&lang=fr`;
+            },
+            (error) => {
+                console.error('Erreur de géolocalisation:', error);
+            }
+        );
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

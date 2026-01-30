@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InspirAventure - Nature et Voyage</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    
+</head>
+
+
+    <!-- Barre de Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo-transparent-png.png" alt="Logo InspirAventure" width="100" height="70">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownClient" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Client
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="destinations.html">Destinations</a></li>
+                            <li><a class="dropdown-item" href="activite.html">Activités</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="propos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav><!-- Section Hero avec Carousel -->
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="hero-overlay"></div>
+                <img src="images/photo5.jpg" class="d-block w-100" alt="Paysage 1">
+                <div class="carousel-caption">
+                    <h1>Découvrez la beauté de la nature</h1>
+                    <p>Explorez des destinations uniques et inspirantes.</p>
+                    <a href="destinations.html" class="btn btn-primary">Voir les Destinations</a>
+                </div>
+                
+            </div>
+            <div class="carousel-item">
+                <div class="hero-overlay"></div>
+                <img src="images/photo2.jpg" class="d-block w-100" alt="Paysage 2">
+                <div class="carousel-caption">
+                    <h1 >Évasion et Sérénité</h1>
+                    <p>Partez à l'aventure dans des lieux époustouflants.</p>
+                    <a href="destinations.html" class="btn btn-primary">Voir les Destinations</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="hero-overlay"></div>
+                <img src="images/photo3.jpg" class="d-block w-100" alt="Paysage 3">
+                <div class="carousel-caption">
+                    <h1>Une nouvelle expérience</h1>
+                    <p>Vivez des moments inoubliables au cœur de la nature.</p>
+                    <a href="destinations.html" class="btn btn-primary">Voir les Destinations</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Précédent</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Suivant</span>
+        </button>
+    </div>
+    
+    <style>
+     /* Ajuster la taille et la visibilité de la légende sur les petits écrans */
+.carousel-caption {
+    bottom: 15%; /* Position ajustée */
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .carousel-caption h1 {
+        font-size: 1.5rem; /* Taille réduite */
+    }
+    .carousel-caption p {
+        font-size: 1rem; /* Taille réduite */
+    }
+    .carousel-caption a {
+        font-size: 0.9rem; /* Taille réduite pour le bouton */
+        padding: 8px 16px;
+    }
+}
+
+/* Ajouter une ombre pour le texte afin de le rendre plus lisible */
+.carousel-caption h1, .carousel-caption p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+
+
+    </style>
+    
+   <!--   Destinations -->
+    <section id="destinations" class="py-5">
+      <div class="container">
+          <h2 class="text-center mb-5">Destinations Populaires</h2>
+          <div class="row">
+              <div class="col-md-4 mb-4">
+                  <div class="card">
+                      <img src="images/destination2.jpg" class="card-img-top" alt="Destination 1">
+                      <div class="card-body">
+                          <h5 class="card-title">Bali, Indonésie</h5>
+                          <p class="card-text">Découvrez la magie de Bali, ses plages et ses paysages époustouflants.</p>
+                          <a href="destinations.html" class="btn btn-primary">Voir plus</a>
+                      </div>
+                  </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                  <div class="card">
+                      <img src="images/destination1.jpg" class="card-img-top" alt="Destination 2">
+                      <div class="card-body">
+                          <h5 class="card-title">Santorin, Grèce</h5>
+                          <p class="card-text">Explorez l'architecture unique et les couchers de soleil légendaires.</p>
+                          <a href="destinations.html" class="btn btn-primary">Voir plus</a>
+                      </div>
+                  </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                  <div class="card">
+                      <img src="images/destination3.jpg" class="card-img-top" alt="Destination 3">
+                      <div class="card-body">
+                          <h5 class="card-title">Machu Picchu, Pérou</h5>
+                          <p class="card-text">Plongez dans l'histoire des Incas avec une vue spectaculaire.</p>
+                          <a href="destinations.html" class="btn btn-primary">Voir plus</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+  
+  <section id="apropos" class="about-section position-relative py-5 text-white">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0 text-center">
+                <img src="images/About.jpg" alt="Nature inspirante" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="mb-4">À propos de Nous</h2>
+                <p>Chez NatureScape, nous nous engageons à offrir aux voyageurs des expériences inoubliables, en les connectant à des destinations magnifiques et à des aventures qui inspirent.</p>
+                <p>Nous valorisons la découverte, le respect de l'environnement, et la connexion authentique avec le monde qui nous entoure. Explorez avec nous et laissez-vous inspirer par la beauté et la diversité de notre planète.</p>
+                <a href="propos.html" class="btn btn-primary mt-3">En savoir plus</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="activites" class="activities-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Activités Recommandées</h2>
+        <div class="activities-grid">
+            <div class="activity-item">
+                <img src="images/hiking1 (1).jpg" alt="Randonnée" class="activity-img">
+                <div class="activity-overlay">
+                    <h5>Randonnée</h5>
+                    <p>Explorez des sentiers pittoresques et connectez-vous avec la nature.</p>
+                    <a href="activite.html" class="btn btn-primary mt-3">Voir Détails</a>
+                </div>
+            </div>
+            <div class="activity-item">
+                <img src="images/camping2.jpg" alt="Camping" class="activity-img">
+                <div class="activity-overlay">
+                    <h5>Camping</h5>
+                    <p>Passez des nuits sous les étoiles et profitez de la tranquillité.</p>
+                    <a href="activite.html" class="btn btn-primary mt-3">Voir Détails</a>
+                </div>
+            </div>
+            <div class="activity-item">
+                <img src="images/water-sports.jpg" alt="Sports Nautiques" class="activity-img">
+                <div class="activity-overlay">
+                    <h5>Sports Nautiques</h5>
+                    <p>Découvrez les sensations fortes du surf et du kayak.</p>
+                    <a href="activite.html" class="btn btn-primary mt-3">Voir Détails</a>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+  
+<!-- Section Témoignages des Voyageurs -->
+<section id="temoignages" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Témoignages des Voyageurs</h2>
+        <div class="row">
+            <!-- Témoignage 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card temoignage-card shadow-sm">
+                    <div class="card-body">
+                        <p class="card-text">"J'ai vécu une expérience inoubliable avec InspirAventure. Les paysages étaient à couper le souffle!"</p>
+                        <h5 class="card-title mt-3">- Marie D.</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- Fin Témoignage 1 -->
+
+            <!-- Témoignage 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card temoignage-card shadow-sm">
+                    <div class="card-body">
+                        <p class="card-text">"Une aventure incroyable, parfaitement organisée et respectueuse de l'environnement."</p>
+                        <h5 class="card-title mt-3">- Jean P.</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- Fin Témoignage 2 -->
+
+            <!-- Témoignage 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card temoignage-card shadow-sm">
+                    <div class="card-body">
+                        <p class="card-text">"Je recommande fortement cette agence pour découvrir la nature sous un autre angle."</p>
+                        <h5 class="card-title mt-3">- Clara L.</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- Fin Témoignage 3 -->
+        </div>
+    </div>
+</section>
+<!-- Fin de la section Témoignages -->
+<!-- Section Galerie Vidéo -->
+<section id="galerie-video" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Galerie Vidéo</h2>
+        <div class="row">
+            <!-- Vidéo 1 -->
+            <div class="col-md-6 mb-4">
+                <div class="video-item position-relative">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/c8aFcHFu8QM" 
+                            title="Planet Earth II - Mountains" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+            <!-- Fin Vidéo 1 -->
+
+            <!-- Vidéo 2 -->
+            <div class="col-md-6 mb-4">
+                <div class="video-item position-relative">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/cTQ3Ko9ZKg8" 
+                            title="Around the World in 4K - Beautiful Destinations" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+            <!-- Fin Vidéo 2 -->
+
+            <!-- Vidéo 3 -->
+            <div class="col-md-6 mb-4">
+                <div class="video-item position-relative">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/3SsK-cxlj_w" 
+                            title="National Geographic - Epic Journeys" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+            <!-- Fin Vidéo 3 -->
+
+            <!-- Vidéo 4 -->
+            <div class="col-md-6 mb-4">
+                <div class="video-item position-relative">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/wFOt63tXsNs" 
+                            title="Top 10 Most Beautiful Places in the World 2023" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+            <!-- Fin Vidéo 4 -->
+        </div>
+    </div>
+</section>
+<!-- Fin de la section Galerie Vidéo -->
+<!-- Section Blog / Conseils de Voyage -->
+<section id="blog" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Conseils de Voyage</h2>
+        <div class="blog-grid">
+            <!-- Article 1 -->
+            <div class="blog-item">
+                <div class="blog-img-wrapper">
+                    <img src="images/blog1.jpg" alt="Conseil de Voyage 1" class="blog-img">
+                </div>
+                <div class="blog-content">
+                    <h3>10 Astuces pour un Voyage Réussi</h3>
+                    <p>Découvrez comment maximiser votre expérience de voyage avec ces conseils essentiels.</p>
+                    <a href="activite.html" class="btn-lire-suite">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Article 2 -->
+            <div class="blog-item blog-item-alt">
+                <div class="blog-content">
+                    <h3>Les Destinations à Découvrir en 2024</h3>
+                    <p>Explorez les meilleures destinations à ajouter à votre liste de souhaits pour cette année.</p>
+                    <a href="activite.html" class="btn-lire-suite">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="blog-img-wrapper">
+                    <img src="images/blog2.jpg" alt="Conseil de Voyage 2" class="blog-img">
+                </div>
+            </div>
+
+            <!-- Article 3 -->
+            <div class="blog-item">
+                <div class="blog-img-wrapper">
+                    <img src="images/blog3.jpg" alt="Conseil de Voyage 3" class="blog-img">
+                </div>
+                <div class="blog-content">
+                    <h3>Les Meilleurs Gadgets de Voyage</h3>
+                    <p>Restez connecté et organisé avec ces gadgets indispensables pour les voyageurs modernes.</p>
+                    <a href="activite.html" class="btn-lire-suite">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Fin de la section Blog / Conseils de Voyage -->
+<!-- Section Texte Prédominant avec Icônes -->
+<section id="texte-dominant" class="text-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Pourquoi Voyager avec Nous ?</h2>
+        <p class="lead text-center mb-4">
+            Chez NatureScape, nous croyons que chaque voyage est une occasion de découvrir de nouvelles perspectives, de créer des souvenirs inoubliables et de se connecter avec le monde de manière authentique.
+        </p>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <h4 class="text-section-title">
+                    <i class="fas fa-map-marker-alt me-2" style="color: var(--orange);"></i>Expertise et Passion
+                </h4>
+                <p>Nos experts en voyages sont passionnés par l'exploration et dévoués à planifier des itinéraires sur mesure qui répondent à vos attentes.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h4 class="text-section-title">
+                    <i class="fas fa-leaf me-2" style="color: var(--orange);"></i>Engagement Écoresponsable
+                </h4>
+                <p>Nous sommes engagés à promouvoir un tourisme respectueux de l'environnement, en favorisant des pratiques durables et des initiatives locales.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h4 class="text-section-title">
+                    <i class="fas fa-shield-alt me-2" style="color: var(--orange);"></i>Confort et Sécurité
+                </h4>
+                <p>Votre sécurité et votre confort sont notre priorité. Nous veillons à ce que chaque aspect de votre voyage soit pris en charge avec le plus grand soin.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Section d'Abonnement et Newsletter -->
+<section id="newsletter" class="newsletter-section py-5">
+    <div class="container text-center">
+        <h2 class="mb-4">Rejoignez notre Newsletter</h2>
+        <p class="mb-4">Recevez les dernières nouvelles, conseils de voyage et offres exclusives directement dans votre boîte mail.</p>
+        <form class="newsletter-form d-flex justify-content-center">
+            <input type="email" class="form-control w-50 me-2" placeholder="Entrez votre adresse e-mail" required>
+            <button type="submit" class="btn btn-primary">S'abonner</button>
+        </form>
+        <!-- Élément de notification -->
+        <div id="notification" style="display: none; margin-top: 15px; color: green;">
+            Vous vous êtes abonné avec succès !
+        </div>
+    </div>
+</section>
+
+<!-- Script JavaScript -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.querySelector('.newsletter-form');
+        const notification = document.getElementById('notification');
+        
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Empêche l'envoi réel du formulaire
+            notification.style.display = 'block'; // Affiche la notification
+            setTimeout(() => {
+                notification.style.display = 'none'; // Cache la notification après 3 secondes
+            }, 3000);
+            form.reset(); // Réinitialise le formulaire après l'envoi
+        });
+    });
+</script>
+
+<!-- Footer -->
+<footer class="footer-modern bg-dark text-light py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Section sur l'entreprise -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">NatureScape</h5>
+                <p>Explorez le monde avec nous et découvrez des aventures uniques, en restant connecté à la beauté de la nature et aux voyages écoresponsables.</p>
+                <div class="mt-3">
+                    <img src="images/logo.png" alt="Logo " class="img-fluid" style="max-width: 150px;">
+                </div>
+            </div>
+
+            <!-- Liens rapides -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">Liens rapides</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#accueil" class="footer-link">Accueil</a></li>
+                    <li><a href="#destinations" class="footer-link">Destinations</a></li>
+                    <li><a href="#activites" class="footer-link">Activités</a></li>
+                    <li><a href="#destinations" class="footer-link">Conseils de Voyage</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact rapide -->
+            <div class="col-md-3 col-lg-3 mb-4">
+                <h5 class="footer-title text-uppercase text-orange">Contact</h5>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-map-marker-alt me-2"></i> Adresse, Ville, Pays</li>
+                    <li><i class="fas fa-envelope me-2"></i> yassine@NatureScape.com</li>
+                    <li><i class="fas fa-phone-alt me-2"></i> + 01 234 567 88</li>
+                </ul>
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="col-md-3 col-lg-3 mb-4 text-center">
+                <h5 class="footer-title text-uppercase text-orange">Suivez-nous</h5>
+                <div class="social-icons">
+                    <a href="contact.html" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="contact.html" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+           <!-- Ligne de séparation -->
+           <hr class="mt-3" style="border-color: var(--orange);">
+        <!-- Copyright -->
+        <div class="text-center mt-3">
+            <p>© 2024 NatureScape. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
